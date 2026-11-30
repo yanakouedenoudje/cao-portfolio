@@ -6,7 +6,7 @@ Robot à deux roues modélisé sous Autodesk Fusion : corps en forme de boîte a
 
 ## Contexte
 
-[À COMPLÉTER : origine du modèle (conception personnelle ou modèle de référence, avec la source).]
+Conception personnelle.
 
 ## Caractéristiques
 
@@ -23,7 +23,7 @@ Robot à deux roues modélisé sous Autodesk Fusion : corps en forme de boîte a
 ## Ma contribution
 
 - Assemblage complet des pièces avec liaisons (joints) sous Fusion.
-- [À COMPLÉTER : pièces modélisées par moi.]
+- Toutes les pièces sont modélisées par moi
 
 ## Fichiers
 
@@ -35,7 +35,6 @@ Robot à deux roues modélisé sous Autodesk Fusion : corps en forme de boîte a
 | `pieces/` | Les 4 pièces séparées : tête/corps, jambe, jambe 2 et roue (.f3d, .step, .stl) |
 | `images/` | Rendus et captures |
 
-La roue est la même pièce que celle du projet robot désherbeur.
 
 ## Outils
 
