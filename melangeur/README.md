@@ -6,7 +6,7 @@ Mélangeur sur colonne modélisé sous Autodesk Fusion : boîte de commande, out
 
 ## Contexte
 
-[À COMPLÉTER : origine du modèle (conception personnelle ou modèle de référence, avec la source) et usage prévu du mélangeur.]
+Conception personnelle
 
 ## Caractéristiques
 
@@ -23,7 +23,7 @@ Mélangeur sur colonne modélisé sous Autodesk Fusion : boîte de commande, out
 ## Ma contribution
 
 - Assemblage complet des pièces avec liaisons sous Fusion.
-- [À COMPLÉTER : pièces modélisées par moi.]
+- Toutes les pièces sont modélisées par moi
 
 ## Fichiers
 
