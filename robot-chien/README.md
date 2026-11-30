@@ -6,9 +6,7 @@ Robot chien à quatre roues modélisé sous Autodesk Fusion : corps allongé ave
 
 ## Contexte
 
-[À COMPLÉTER : origine du modèle (conception personnelle ou modèle de référence, avec la source).]
-
-Le capteur LiDAR RPLIDAR C1 est un composant commercial (Slamtec). [À COMPLÉTER : source du modèle 3D du RPLIDAR C1, réalisé par moi ou téléchargé, avec le lien.]
+Conception personnelle ou modèle de référence, avec la source)
 
 ## Caractéristiques
 
@@ -23,7 +21,7 @@ Le capteur LiDAR RPLIDAR C1 est un composant commercial (Slamtec). [À COMPLÉTE
 ## Ma contribution
 
 - Assemblage complet des pièces avec liaisons (joints) sous Fusion.
-- [À COMPLÉTER : pièces modélisées par moi.]
+- Toutes les pièces sont modélisées par moi
 
 ## Fichiers
 
@@ -34,8 +32,6 @@ Le capteur LiDAR RPLIDAR C1 est un composant commercial (Slamtec). [À COMPLÉTE
 | `robot_chien_assemblage.stl` | Maillage de l'assemblage, visualisable en 3D sur GitHub |
 | `pieces/` | Jambes et roue séparées (.f3d, .step, .stl) |
 | `images/` | Rendus et captures |
-
-Certaines pièces (jambes, roues) sont communes avec les projets robot à 2 roues et robot désherbeur.
 
 ## Outils
 
