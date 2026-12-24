@@ -6,7 +6,7 @@ Série de cinq pièces de transmission mécanique modélisées sous Autodesk Fus
 
 ## Contexte
 
-[À COMPLÉTER : origine des pièces (exercices d'après plans de référence ou conceptions personnelles, avec les sources).]
+Conception personnelle
 
 ## Caractéristiques
 
@@ -21,7 +21,6 @@ Série de cinq pièces de transmission mécanique modélisées sous Autodesk Fus
 ## Ma contribution
 
 - Modélisation 3D de chaque pièce (esquisses, révolutions, extrusions, perçages, filetage).
-- [À COMPLÉTER : pièces dont les plans ou dimensions viennent d'une référence.]
 
 ## Fichiers
 
