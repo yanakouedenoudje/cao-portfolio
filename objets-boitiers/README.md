@@ -6,7 +6,7 @@ Deux objets modélisés sous Autodesk Fusion : un boîtier avec couvercle gravé
 
 ## Contexte
 
-[À COMPLÉTER : origine des modèles (conception personnelle ou modèle de référence, avec la source).]
+Conception personnelle
 
 ## Caractéristiques
 
@@ -19,7 +19,6 @@ Deux objets modélisés sous Autodesk Fusion : un boîtier avec couvercle gravé
 ## Ma contribution
 
 - Modélisation 3D complète des deux objets (esquisses, extrusions, congés, texte gravé).
-- [À COMPLÉTER : autres éléments réalisés par moi.]
 
 ## Fichiers
 
