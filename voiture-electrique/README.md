@@ -1,6 +1,6 @@
 # Voiture électrique
 
-![Rendu 3D de la voiture électrique](images/voiture_electrique.png)
+![Rendu 3D de la voiture électrique](images/ycar_electrique.png)
 
 Voiture électrique ouverte à plusieurs places modélisée sous Autodesk Fusion : châssis avec toit, banquettes, volant et cloisons, quatre pneus et nom YCAR ÉLECTRIQUE gravé.
 
